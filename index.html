@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact MA Reps - Support Fur Ban Bill H.990/S.551</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, sans-serif;
+            line-height: 1.65;
+            color: #1a1a1a;
+            background: #f9fafb;
+            min-height: 100vh;
+            padding: 0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 880px;
+            margin: 0 auto;
+            background: white;
+        }
+
+        .header {
+            background: #0a0a0a;
+            color: white;
+            padding: 48px 48px 40px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            margin-bottom: 12px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+        }
+
+        .header .bill-number {
+            font-size: 16px;
+            opacity: 0.7;
+            margin-bottom: 24px;
+            font-weight: 400;
+            letter-spacing: 0.01em;
+        }
+
+        .deadline {
+            background: #dc2626;
+            color: white;
+            padding: 10px 18px;
+            font-weight: 600;
+            font-size: 13px;
+            display: inline-block;
+            border-radius: 6px;
+            letter-spacing: 0.02em;
+            text-transform: uppercase;
+        }
+
+        .content {
+            padding: 32px 48px 48px;
+        }
+
+        .section {
+            margin-bottom: 32px;
+        }
+
+        .section h2 {
+            font-size: 16px;
+            color: #0a0a0a;
+            margin-bottom: 14px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        .workflow-guide {
+            background: #fef9f3;
+            border: 1px solid #fed7aa;
+            padding: 24px;
+            border-radius: 8px;
+            margin-bottom: 32px;
+        }
+
+        .workflow-guide h3 {
+            font-size: 15px;
+            font-weight: 700;
+            color: #0a0a0a;
+            margin-bottom: 12px;
+        }
+
+        .workflow-guide ol {
+            margin-left: 20px;
+            color: #92400e;
+            font-size: 14px;
+        }
+
+        .workflow-guide li {
+            margin-bottom: 6px;
+        }
+
+        .key-facts {
+            background: #f0fdf4;
+            border: 1px solid #86efac;
+            padding: 24px;
+            border-radius: 8px;
+            margin-bottom: 32px;
+        }
+
+        .key-facts h3 {
+            font-size: 15px;
+            font-weight: 700;
+            color: #0a0a0a;
+            margin-bottom: 12px;
+        }
+
+        .key-facts ul {
+            margin-left: 20px;
+            color: #166534;
+            font-size: 14px;
+        }
+
+        .key-facts li {
+            margin-bottom: 8px;
+        }
+
+        .priority-banner {
+            background: transparent;
+            color: #0a0a0a;
+            padding: 0;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .contacts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .contact-card {
+            background: #fafafa;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e5e7eb;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact-card:hover {
+            border-color: #0a0a0a;
+        }
+
+        .contact-card.sponsor {
+            background: #f0fdf4;
+            border-color: #86efac;
+        }
+
+        .contact-card.sponsor:hover {
+            border-color: #22c55e;
+        }
+
+        .contact-card.emailed {
+            background: #dcfce7;
+            border-color: #22c55e;
+            border-width: 2px;
+        }
+
+        .contact-card.emailed .btn-primary {
+            background: #22c55e;
+            cursor: default;
+        }
+
+        .contact-card.emailed .btn-primary:hover {
+            background: #22c55e;
+            transform: none;
+        }
+
+        .contact-card h3 {
+            font-size: 15px;
+            color: #0a0a0a;
+            margin-bottom: 4px;
+            font-weight: 600;
+        }
+
+        .contact-card .role {
+            font-size: 13px;
+            color: #6b7280;
+            margin-bottom: 12px;
+        }
+
+        .contact-card .email {
+            font-size: 13px;
+            color: #4b5563;
+            word-break: break-word;
+            font-family: 'SF Mono', Monaco, monospace;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 12px;
+        }
+
+        .contact-card .email-text {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .email-copy-btn {
+            background: white;
+            border: 1px solid #d1d5db;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            flex-shrink: 0;
+            white-space: nowrap;
+        }
+
+        .email-copy-btn:hover {
+            border-color: #0a0a0a;
+            background: #fafafa;
+        }
+
+        .sponsor-badge {
+            display: inline-block;
+            background: #22c55e;
+            color: white;
+            font-size: 11px;
+            padding: 4px 10px;
+            border-radius: 4px;
+            margin-bottom: 12px;
+            font-weight: 600;
+            letter-spacing: 0.01em;
+        }
+
+        .note {
+            font-size: 12px;
+            color: #6b7280;
+            font-style: italic;
+            margin-bottom: 12px;
+        }
+
+        .expandable-section {
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            margin-bottom: 24px;
+            overflow: hidden;
+        }
+
+        .expandable-section.expanded {
+            /* Default expanded */
+        }
+
+        .expandable-header {
+            background: #fafafa;
+            padding: 20px 24px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.2s ease;
+        }
+
+        .expandable-header:hover {
+            background: #f3f4f6;
+        }
+
+        .expandable-header h3 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #0a0a0a;
+        }
+
+        .expandable-icon {
+            font-size: 18px;
+            color: #6b7280;
+            transition: transform 0.3s ease;
+        }
+
+        .expandable-section.expanded .expandable-icon {
+            transform: rotate(180deg);
+        }
+
+        .expandable-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .expandable-section.expanded .expandable-content {
+            max-height: 3000px;
+        }
+
+        .expandable-inner {
+            padding: 24px;
+        }
+
+        .email-template {
+            background: white;
+            padding: 0;
+            margin-bottom: 24px;
+        }
+
+        .email-template label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #0a0a0a;
+            font-size: 14px;
+        }
+
+        .input-group {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .email-template input,
+        .email-template textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 14px;
+            transition: all 0.2s ease;
+            background: #fafafa;
+        }
+
+        .email-template input:focus,
+        .email-template textarea:focus {
+            outline: none;
+            border-color: #0a0a0a;
+            background: white;
+        }
+
+        .email-template textarea {
+            min-height: 300px;
+            resize: vertical;
+            line-height: 1.5;
+        }
+
+        .copy-btn-small {
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: white;
+            border: 1px solid #d1d5db;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .copy-btn-small:hover {
+            border-color: #0a0a0a;
+            background: #fafafa;
+        }
+
+        .btn {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-align: center;
+            text-decoration: none;
+            display: block;
+            width: 100%;
+        }
+
+        .btn-primary {
+            background: #0a0a0a;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #262626;
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .success-toast {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: #0a0a0a;
+            color: white;
+            padding: 16px 24px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            display: none;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+
+        .success-toast.show {
+            display: block;
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateY(100px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .resources {
+            background: #fafafa;
+            padding: 24px;
+            border-radius: 8px;
+            border: 1px solid #e5e7eb;
+        }
+
+        .resources h3 {
+            color: #0a0a0a;
+            margin-bottom: 14px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .resources ul {
+            list-style: none;
+            color: #4b5563;
+        }
+
+        .resources li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .resources li:before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: #9ca3af;
+        }
+
+        .resources a {
+            color: #0a0a0a;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s ease;
+        }
+
+        .resources a:hover {
+            border-bottom-color: #0a0a0a;
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 48px 24px 40px;
+            }
+
+            .header h1 {
+                font-size: 26px;
+            }
+
+            .content {
+                padding: 40px 24px 48px;
+            }
+
+            .contacts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .copy-btn-small {
+                position: static;
+                transform: none;
+                width: 100%;
+                margin-top: 8px;
+            }
+
+            .success-toast {
+                left: 24px;
+                right: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Support the Massachusetts Fur Ban</h1>
+            <div class="bill-number">H.990 / S.551 - An Act Prohibiting the Sale of Newly Farmed Fur Products</div>
+            <div class="deadline">⏰ Action Needed by March 18, 2026</div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2>Your Name</h2>
+                <div class="email-template">
+                    <div class="input-group">
+                        <label for="name">Your Name:</label>
+                        <input type="text" id="name" placeholder="Enter your full name">
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Email Content</h2>
+                <div class="email-template">
+                    <div class="input-group">
+                        <label for="subject">Subject Line (Most Important!):</label>
+                        <input type="text" id="subject" value="Please Pass H.990/S.551 Favorably Out of Committee (An Act prohibiting the sale of newly farmed fur products)">
+                        <button class="copy-btn-small" onclick="copySubject()">Copy</button>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="body">Email Body (Feel free to customize with personal stories):</label>
+                        <textarea id="body">Dear [Representative/Senator [LAST NAME]],
+
+Please pass H.990/S.551 - "An Act prohibiting the sale of newly farmed fur products" favorably out of the Joint Committee on Environment and Natural Resources.
+
+This bill is critical for three key reasons:
+
+ANIMAL WELFARE: Every year, more than 100 million animals are raised and killed for their fur. On fur factory farms, animals spend their entire lives in cramped cages, deprived of natural behaviors, only to be crudely gassed or anally electrocuted. The stress causes self-mutilation and infected wounds. No animal deserves to die for a luxury product.
+
+PUBLIC HEALTH: Fur farms are breeding grounds for pandemics. In 2020, mink on hundreds of farms across Europe and the U.S. tested positive for COVID-19. Farmed mink in Denmark and the Netherlands spread the mutated virus to humans. To protect public health, European governments killed nearly 20 million mink and passed laws banning fur farming.
+
+ENVIRONMENT: Fur production creates massive pollution. Waste runoff pollutes soil and waterways. The tanning process uses toxic chemicals like chromium and formaldehyde. European advertising authorities have ruled that calling fur "environmentally friendly" is "false and misleading."
+
+Massachusetts is ready to join the growing movement: California banned fur sales in 2019. Eight MA municipalities (Wellesley, Weston, Brookline, Plymouth, Cambridge, Arlington, Attleboro, and Lexington) have already banned fur sales. Major brands like Gucci, Armani, Canada Goose, and Massachusetts-based TJX are fur-free. Humane alternatives exist that match the quality without the cruelty.
+
+Thank you for your serious consideration on this important matter affecting health, the environment, and most importantly animal rights and welfare.
+
+Respectfully,
+[YOUR NAME]</textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <span class="priority-banner">Highest Priority - Email All 4:</span>
+                <h2>Committee Chairs & Vice-Chairs</h2>
+                <p style="font-size: 14px; color: #6b7280; margin-bottom: 20px;">
+                    These are the most important contacts. Individual emails work best - click each button to send personalized emails.
+                </p>
+
+                <div class="contacts-grid">
+                    <div class="contact-card">
+                        <h3>Sen. Becca Rausch</h3>
+                        <div class="role">Chair</div>
+                        <div class="email">
+                            <span class="email-text">Becca.Rausch@masenate.gov</span>
+                            <button class="email-copy-btn" onclick="copyEmail('Becca.Rausch@masenate.gov')">Copy</button>
+                        </div>
+                        <button class="btn btn-primary" onclick="emailIndividual(0)">📧 Email Sen. Rausch</button>
+                    </div>
+
+                    <div class="contact-card sponsor">
+                        <h3>Sen. Dylan Fernandes</h3>
+                        <div class="role">Vice Chair</div>
+                        <div class="email">
+                            <span class="email-text">Dylan.fernandes@masenate.gov</span>
+                            <button class="email-copy-btn" onclick="copyEmail('Dylan.fernandes@masenate.gov')">Copy</button>
+                        </div>
+                        <span class="sponsor-badge">Already Co-Sponsored ✓</span>
+                        <div class="note">Thank him & ask him to push for passage</div>
+                        <button class="btn btn-primary" onclick="emailIndividual(1)">📧 Email Sen. Fernandes</button>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>Rep. Christine Barber</h3>
+                        <div class="role">Chair</div>
+                        <div class="email">
+                            <span class="email-text">Christine.Barber@mahouse.gov</span>
+                            <button class="email-copy-btn" onclick="copyEmail('Christine.Barber@mahouse.gov')">Copy</button>
+                        </div>
+                        <button class="btn btn-primary" onclick="emailIndividual(2)">📧 Email Rep. Barber</button>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3>Rep. Simon Cataldo</h3>
+                        <div class="role">Vice-Chair</div>
+                        <div class="email">
+                            <span class="email-text">Simon.Cataldo@mahouse.gov</span>
+                            <button class="email-copy-btn" onclick="copyEmail('Simon.Cataldo@mahouse.gov')">Copy</button>
+                        </div>
+                        <button class="btn btn-primary" onclick="emailIndividual(3)">📧 Email Rep. Cataldo</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="expandable-section" id="allContacts">
+                    <div class="expandable-header" onclick="toggleExpand('allContacts')">
+                        <div>
+                            <h3>Additional Committee Members (Co-Sponsors)</h3>
+                            <span style="font-size: 13px; color: #6b7280;">Also helpful to email - they already support the bill</span>
+                        </div>
+                        <span class="expandable-icon">▼</span>
+                    </div>
+                    <div class="expandable-content">
+                        <div class="expandable-inner">
+                            <p style="font-size: 14px; color: #6b7280; margin-bottom: 20px;">
+                                These members have already co-sponsored the bill - thank them and encourage them to push for passage!
+                            </p>
+                            <div class="contacts-grid">
+                                <div class="contact-card sponsor">
+                                    <h3>Sen. Michael Moore</h3>
+                                    <div class="role">Committee Member</div>
+                                    <div class="email">
+                                        <span class="email-text">Michael.Moore@masenate.gov</span>
+                                        <button class="email-copy-btn" onclick="copyEmail('Michael.Moore@masenate.gov')">Copy</button>
+                                    </div>
+                                    <span class="sponsor-badge">Co-Sponsored ✓</span>
+                                    <div class="note">Thank him & ask him to push for passage</div>
+                                    <button class="btn btn-primary" onclick="emailCoSponsor(0)">📧 Email Sen. Moore</button>
+                                </div>
+                                <div class="contact-card sponsor">
+                                    <h3>Rep. Tackey Chan</h3>
+                                    <div class="role">Committee Member</div>
+                                    <div class="email">
+                                        <span class="email-text">Tackey.Chan@mahouse.gov</span>
+                                        <button class="email-copy-btn" onclick="copyEmail('Tackey.Chan@mahouse.gov')">Copy</button>
+                                    </div>
+                                    <span class="sponsor-badge">Co-Sponsored ✓</span>
+                                    <div class="note">Thank him & ask him to push for passage</div>
+                                    <button class="btn btn-primary" onclick="emailCoSponsor(1)">📧 Email Rep. Chan</button>
+                                </div>
+                                <div class="contact-card sponsor">
+                                    <h3>Rep. Michelle Ciccolo</h3>
+                                    <div class="role">Committee Member</div>
+                                    <div class="email">
+                                        <span class="email-text">Michelle.Ciccolo@mahouse.gov</span>
+                                        <button class="email-copy-btn" onclick="copyEmail('Michelle.Ciccolo@mahouse.gov')">Copy</button>
+                                    </div>
+                                    <span class="sponsor-badge">Co-Sponsored ✓</span>
+                                    <div class="note">Thank her & ask her to push for passage</div>
+                                    <button class="btn btn-primary" onclick="emailCoSponsor(2)">📧 Email Rep. Ciccolo</button>
+                                </div>
+                                <div class="contact-card sponsor">
+                                    <h3>Rep. Natalie Higgins</h3>
+                                    <div class="role">Committee Member</div>
+                                    <div class="email">
+                                        <span class="email-text">Natalie.Higgins@mahouse.gov</span>
+                                        <button class="email-copy-btn" onclick="copyEmail('Natalie.Higgins@mahouse.gov')">Copy</button>
+                                    </div>
+                                    <span class="sponsor-badge">Co-Sponsored ✓</span>
+                                    <div class="note">Thank her & ask her to push for passage</div>
+                                    <button class="btn btn-primary" onclick="emailCoSponsor(3)">📧 Email Rep. Higgins</button>
+                                </div>
+                            </div>
+                            <p style="font-size: 13px; color: #6b7280; margin-top: 20px;">
+                                For full committee member list with emails, visit:
+                                <a href="https://malegislature.gov/Committees/Detail/J21/194" target="_blank" style="color: #0a0a0a; text-decoration: underline;">malegislature.gov/Committees/Detail/J21/194</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="key-facts">
+                    <h3>Why This Bill Matters (Source: MSPCA)</h3>
+                    <ul>
+                        <li><strong>Animal Cruelty:</strong> 100+ million animals raised and killed for fur annually. Animals spend entire lives in cramped cages, deprived of natural behaviors, then crudely gassed or anally electrocuted. Stress causes self-mutilation and infected wounds. Animals documented being skinned alive.</li>
+                        <li><strong>Public Health Risk:</strong> In 2020, mink on hundreds of farms across Europe and US tested positive for COVID-19. Farmed mink in Denmark and Netherlands spread mutated virus to humans—only known animal-to-human transmission outside original source. Mutations could reduce vaccine efficacy. Governments killed nearly 20 million mink; France and Netherlands banned fur farming.</li>
+                        <li><strong>Environmental Damage:</strong> Waste runoff pollutes soil and waterways. Tanning uses toxic chemicals like chromium and formaldehyde. European truth-in-advertising committees ruled calling fur "environmentally friendly" is "false and misleading."</li>
+                        <li><strong>Growing Movement:</strong> California banned fur sales (2019). MA towns: Wellesley, Weston, Brookline, Plymouth, Cambridge, Arlington, Attleboro, Lexington. Major brands: TJX (MA-based), Nordstrom, Macy's, Bloomingdale's, Canada Goose, Chanel, Coach, Gucci, Armani—all fur-free. 20+ European countries banned/restricted fur farming since 2000. Israel banned fur sales (2021, first country). Romania banned fur farming (2024).</li>
+                        <li><strong>Humane Alternatives Exist:</strong> Giorgio Armani (2016): "technological progress...allows us to have valid alternatives...render cruel practices unnecessary." Michael Kors (2017): "advances in fabrications...create luxe aesthetic using non-animal fur." Innovation creates sustainable, cruelty-free future.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="resources">
+                    <h3>Additional Resources</h3>
+                    <ul>
+                        <li><a href="https://www.mspca.org/animal_protection/furbill/" target="_blank">MSPCA Fur Bill Information & Facts</a></li>
+                        <li><a href="https://malegislature.gov/Bills/194/S551" target="_blank">Senate Bill S.551</a></li>
+                        <li><a href="https://malegislature.gov/Bills/194/H990" target="_blank">House Bill H.990</a></li>
+                        <li><a href="https://malegislature.gov/Committees/Detail/J21/194" target="_blank">Full Committee Member List</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="success-toast" id="toast"></div>
+
+    <script>
+        const priorityContacts = [
+            { name: 'Becca Rausch', email: 'Becca.Rausch@masenate.gov', title: 'Senator' },
+            { name: 'Dylan Fernandes', email: 'Dylan.fernandes@masenate.gov', title: 'Senator' },
+            { name: 'Christine Barber', email: 'Christine.Barber@mahouse.gov', title: 'Representative' },
+            { name: 'Simon Cataldo', email: 'Simon.Cataldo@mahouse.gov', title: 'Representative' }
+        ];
+
+        const coSponsorContacts = [
+            { name: 'Michael Moore', email: 'Michael.Moore@masenate.gov', title: 'Senator' },
+            { name: 'Tackey Chan', email: 'Tackey.Chan@mahouse.gov', title: 'Representative' },
+            { name: 'Michelle Ciccolo', email: 'Michelle.Ciccolo@mahouse.gov', title: 'Representative' },
+            { name: 'Natalie Higgins', email: 'Natalie.Higgins@mahouse.gov', title: 'Representative' }
+        ];
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        function getName() {
+            const name = document.getElementById('name').value.trim();
+            if (!name) {
+                alert('Please enter your name first!');
+                document.getElementById('name').focus();
+                return null;
+            }
+            return name;
+        }
+
+        function personalizeEmail(contact, bodyTemplate, name) {
+            const lastName = contact.name.split(' ').pop();
+            return bodyTemplate
+                .replace('[Representative/Senator [LAST NAME]]', `${contact.title} ${lastName}`)
+                .replace('[YOUR NAME]', name);
+        }
+
+        function copySubject() {
+            const subject = document.getElementById('subject').value;
+            navigator.clipboard.writeText(subject).then(() => {
+                showToast('✓ Subject line copied!');
+            });
+        }
+
+        function copyEmail(email) {
+            navigator.clipboard.writeText(email).then(() => {
+                showToast('✓ Copied: ' + email);
+            });
+        }
+
+        function emailIndividual(index) {
+            const name = getName();
+            if (!name) return;
+
+            const contact = priorityContacts[index];
+            const subject = document.getElementById('subject').value;
+            const bodyTemplate = document.getElementById('body').value;
+            const personalizedBody = personalizeEmail(contact, bodyTemplate, name);
+
+            const mailtoLink = `mailto:${contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(personalizedBody)}`;
+            window.open(mailtoLink, '_blank');
+
+            // Mark as emailed
+            const cards = document.querySelectorAll('.contact-card');
+            const card = cards[index];
+            card.classList.add('emailed');
+
+            const button = card.querySelector('.btn-primary');
+            button.textContent = '✓ Emailed ' + contact.name.split(' ').pop();
+
+            showToast(`✓ Opening email to ${contact.name}...`);
+        }
+
+        function emailCoSponsor(index) {
+            const name = getName();
+            if (!name) return;
+
+            const contact = coSponsorContacts[index];
+            const subject = document.getElementById('subject').value;
+            const bodyTemplate = document.getElementById('body').value;
+            const personalizedBody = personalizeEmail(contact, bodyTemplate, name);
+
+            const mailtoLink = `mailto:${contact.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(personalizedBody)}`;
+            window.open(mailtoLink, '_blank');
+
+            // Mark as emailed
+            const expandableContent = document.querySelector('#allContacts .expandable-inner');
+            const cards = expandableContent.querySelectorAll('.contact-card');
+            const card = cards[index];
+            card.classList.add('emailed');
+
+            const button = card.querySelector('.btn-primary');
+            button.textContent = '✓ Emailed ' + contact.name.split(' ').pop();
+
+            showToast(`✓ Opening email to ${contact.name}...`);
+        }
+
+        function toggleExpand(id) {
+            const section = document.getElementById(id);
+            section.classList.toggle('expanded');
+        }
+    </script>
+</body>
+</html>
